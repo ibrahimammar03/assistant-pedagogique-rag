@@ -1,0 +1,374 @@
+{
+ "description": "Jeu de test construit à la main à partir des six chapitres du cours (version Moodle de décembre 2026). 'pertinents' liste les (document, pages) qui contiennent la réponse. Les questions 'hors_perimetre' n'ont pas de réponse dans le corpus.",
+ "dans_perimetre": [
+  {
+   "question": "Que dit la loi de Zipf ?",
+   "pertinents": [
+    [
+     "NLP_Chap1_Prétraitement.pdf",
+     [
+      2
+     ]
+    ],
+    [
+     "NLP_Chap2_Vectorisation de texte.pdf",
+     [
+      2
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Qu'est-ce qu'un hapax ?",
+   "pertinents": [
+    [
+     "NLP_Chap1_Prétraitement.pdf",
+     [
+      2
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Quelle est la différence entre la sur-racinisation et la sous-racinisation ?",
+   "pertinents": [
+    [
+     "NLP_Chap1_Prétraitement.pdf",
+     [
+      5
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Que signifient les étiquettes B, I et O en reconnaissance d'entités nommées ?",
+   "pertinents": [
+    [
+     "NLP_Chap1_Prétraitement.pdf",
+     [
+      9
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Pourquoi faut-il conserver la négation lors du filtrage des mots vides ?",
+   "pertinents": [
+    [
+     "NLP_Chap1_Prétraitement.pdf",
+     [
+      7,
+      13,
+      23
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Quelle est la différence entre l'IDF classique et l'IDF lissée ?",
+   "pertinents": [
+    [
+     "NLP_Chap2_Vectorisation de texte.pdf",
+     [
+      5,
+      18,
+      29
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Que se passe-t-il dans BM25 quand b = 0 ?",
+   "pertinents": [
+    [
+     "NLP_Chap2_Vectorisation de texte.pdf",
+     [
+      7,
+      14
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "À quoi servent les paramètres min_df et max_df ?",
+   "pertinents": [
+    [
+     "NLP_Chap2_Vectorisation de texte.pdf",
+     [
+      4,
+      17,
+      28
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Quelle est la cible de prédiction de CBOW et de Skip-gram ?",
+   "pertinents": [
+    [
+     "NLP_Chap2_Vectorisation de texte.pdf",
+     [
+      8,
+      13
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Comment GloVe construit-il sa matrice de cooccurrences ?",
+   "pertinents": [
+    [
+     "NLP_Chap2_Vectorisation de texte.pdf",
+     [
+      9
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Pourquoi un identifiant numérique ne suffit-il pas à représenter un mot ?",
+   "pertinents": [
+    [
+     "NLP_Chap3_Les embeddings en TALN.pdf",
+     [
+      2
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Quel est le rôle du token [SEP] dans BERT ?",
+   "pertinents": [
+    [
+     "NLP_Chap3_Les embeddings en TALN.pdf",
+     [
+      5,
+      6
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Quelle proportion de tokens BERT masque-t-il pendant le préentraînement ?",
+   "pertinents": [
+    [
+     "NLP_Chap3_Les embeddings en TALN.pdf",
+     [
+      8,
+      22,
+      32
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Qu'est-ce qu'un bi-encodeur comme Sentence-BERT ?",
+   "pertinents": [
+    [
+     "NLP_Chap3_Les embeddings en TALN.pdf",
+     [
+      10
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Quelles sont les trois tables d'embeddings d'entrée de BERT ?",
+   "pertinents": [
+    [
+     "NLP_Chap3_Les embeddings en TALN.pdf",
+     [
+      6
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Qu'est-ce qu'un grand modèle de langage (LLM) ?",
+   "pertinents": [
+    [
+     "NLP_Chap4_LLMs.pdf",
+     [
+      5
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Quel est l'effet de la température sur le softmax ?",
+   "pertinents": [
+    [
+     "NLP_Chap4_LLMs.pdf",
+     [
+      8,
+      28,
+      29
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Quelles sont les trois grandes étapes de fabrication d'un LLM ?",
+   "pertinents": [
+    [
+     "NLP_Chap4_LLMs.pdf",
+     [
+      16,
+      44
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Qu'est-ce que la stratégie de décodage top-p ?",
+   "pertinents": [
+    [
+     "NLP_Chap4_LLMs.pdf",
+     [
+      17
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Quelle mémoire faut-il pour les poids d'un modèle de 7 milliards de paramètres en 16 bits ?",
+   "pertinents": [
+    [
+     "NLP_Chap4_LLMs.pdf",
+     [
+      34,
+      35
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Que signifie CAG ?",
+   "pertinents": [
+    [
+     "NLP_Chap5_RAG__CAG_et_KAG.pdf",
+     [
+      6,
+      14
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Que contient le cache KV ?",
+   "pertinents": [
+    [
+     "NLP_Chap5_RAG__CAG_et_KAG.pdf",
+     [
+      15
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Quand faut-il reconstruire le cache dans un système CAG ?",
+   "pertinents": [
+    [
+     "NLP_Chap5_RAG__CAG_et_KAG.pdf",
+     [
+      18
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Comment un KAG représente-t-il les connaissances extraites des textes ?",
+   "pertinents": [
+    [
+     "NLP_Chap5_RAG__CAG_et_KAG.pdf",
+     [
+      20,
+      21
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Quelle architecture choisir pour un grand corpus qui change souvent ?",
+   "pertinents": [
+    [
+     "NLP_Chap5_RAG__CAG_et_KAG.pdf",
+     [
+      26,
+      33,
+      34
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Quel est le rôle du clipping dans BLEU ?",
+   "pertinents": [
+    [
+     "NLP_Chap6_Metriques_d_évaluation LLMs.pdf",
+     [
+      8,
+      16
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Que mesure ROUGE ?",
+   "pertinents": [
+    [
+     "NLP_Chap6_Metriques_d_évaluation LLMs.pdf",
+     [
+      11
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Comment calcule-t-on le kappa de Cohen ?",
+   "pertinents": [
+    [
+     "NLP_Chap6_Metriques_d_évaluation LLMs.pdf",
+     [
+      43,
+      45
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Qu'est-ce que la métrique pass@k ?",
+   "pertinents": [
+    [
+     "NLP_Chap6_Metriques_d_évaluation LLMs.pdf",
+     [
+      37
+     ]
+    ]
+   ]
+  },
+  {
+   "question": "Quels sont les biais connus d'un LLM utilisé comme juge ?",
+   "pertinents": [
+    [
+     "NLP_Chap6_Metriques_d_évaluation LLMs.pdf",
+     [
+      41
+     ]
+    ]
+   ]
+  }
+ ],
+ "hors_perimetre": [
+  "Quelle est la capitale de l'Australie ?",
+  "Comment préparer une pâte à crêpes ?",
+  "Qui a gagné la Coupe du monde de football 2018 ?",
+  "Comment fonctionne un moteur diesel ?",
+  "Qu'est-ce que la photosynthèse ?",
+  "Comment installer Docker sur Windows ?",
+  "Comment calcule-t-on la distance de Levenshtein entre deux mots ?",
+  "Comment fonctionne un réseau de neurones LSTM ?",
+  "Qu'est-ce que l'algorithme de beam search ?",
+  "Qu'est-ce que l'architecture Mamba ?"
+ ]
+}

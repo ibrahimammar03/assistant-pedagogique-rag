@@ -1,0 +1,642 @@
+[
+  {
+    "type": "dans",
+    "question": "Que dit la loi de Zipf ?",
+    "reponse": "La loi de Zipf propose un modèle de fréquence noté sous la forme $f(r) = 600/r$ [2]. Elle décrit une tendance globale, et ses comptages peuvent être influencés par le thème et la taille du corpus [3].",
+    "refus": false,
+    "meilleur_score": 0.856,
+    "citations": true,
+    "sources": [
+      "NLP_Chap1_Prétraitement.pdf p.1",
+      "NLP_Chap2_Vectorisation de texte.pdf p.15",
+      "NLP_Chap1_Prétraitement.pdf p.22",
+      "NLP_Chap2_Vectorisation de texte.pdf p.26",
+      "NLP_Chap1_Prétraitement.pdf p.17"
+    ],
+    "duree_s": 3.17
+  },
+  {
+    "type": "dans",
+    "question": "Qu'est-ce qu'un hapax ?",
+    "reponse": "Un hapax désigne un terme observé une seule fois dans un corpus [2][3].",
+    "refus": false,
+    "meilleur_score": 0.809,
+    "citations": true,
+    "sources": [
+      "NLP_Chap1_Prétraitement.pdf p.2",
+      "NLP_Chap2_Vectorisation de texte.pdf p.2",
+      "NLP_Chap2_Vectorisation de texte.pdf p.12",
+      "NLP_Chap1_Prétraitement.pdf p.2",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.26"
+    ],
+    "duree_s": 3.85
+  },
+  {
+    "type": "dans",
+    "question": "Quelle est la différence entre la sur-racinisation et la sous-racinisation ?",
+    "reponse": "La différence entre la sur-racinisation et la sous-racinisation est la suivante :\n\n* **La sur-racinisation** fusionne des formes que la tâche exige de distinguer [2]. Par exemple, une recherche sur les organisations risque de renvoyer des documents sur les produits biologiques si « organization » et « organic » partagent le même radical [2]. Confondre ces deux termes illustre ce phénomène [4]. Sur la recherche, une fusion excessive peut faire baisser la précision en ajoutant des résultats hors sujet [2].\n* **La sous-racinisation** laisse séparées des formes que l'on voudrait rapprocher [2]. Par exemple, une règle qui retire uniquement les suffixes réguliers ne peut pas relier directement « vont » et « aller » [2]. Sur la recherche, une fusion insuffisante peut faire baisser le rappel en laissant de côté des documents pertinents [2].",
+    "refus": false,
+    "meilleur_score": 0.863,
+    "citations": true,
+    "sources": [
+      "NLP_Chap1_Prétraitement.pdf p.5",
+      "NLP_Chap1_Prétraitement.pdf p.5",
+      "NLP_Chap1_Prétraitement.pdf p.20",
+      "NLP_Chap1_Prétraitement.pdf p.24",
+      "NLP_Chap1_Prétraitement.pdf p.14"
+    ],
+    "duree_s": 0.88
+  },
+  {
+    "type": "dans",
+    "question": "Que signifient les étiquettes B, I et O en reconnaissance d'entités nommées ?",
+    "reponse": "En reconnaissance d'entités nommées, le codage BIO utilise les étiquettes suivantes pour représenter les frontières où chaque token reçoit une étiquette :\n- **B** marque le début d'une mention [1].\n- **I** marque la continuation d'une mention [1].\n- **O** désigne un élément extérieur [1].",
+    "refus": false,
+    "meilleur_score": 0.855,
+    "citations": true,
+    "sources": [
+      "NLP_Chap1_Prétraitement.pdf p.9",
+      "NLP_Chap1_Prétraitement.pdf p.13",
+      "NLP_Chap1_Prétraitement.pdf p.14",
+      "NLP_Chap1_Prétraitement.pdf p.10",
+      "NLP_Chap1_Prétraitement.pdf p.16"
+    ],
+    "duree_s": 0.75
+  },
+  {
+    "type": "dans",
+    "question": "Pourquoi faut-il conserver la négation lors du filtrage des mots vides ?",
+    "reponse": "Il faut conserver la négation lors du filtrage des mots vides car sa suppression entraîne la perte d'informations discriminantes, de la distinction initiale entre certains avis ou textes, et du jugement négatif [1][3][5]. Par exemple, si l'on retire des mots comme « ne », « pas » ou « plus », des phrases de sens opposés (comme des avis positifs et négatifs) produisent les mêmes sorties ou les mêmes vecteurs, ce qui empêche un classifieur de retrouver la distinction initiale ou fausse la pertinence des documents [1][3][5].",
+    "refus": false,
+    "meilleur_score": 0.876,
+    "citations": true,
+    "sources": [
+      "NLP_Chap1_Prétraitement.pdf p.7",
+      "NLP_Chap1_Prétraitement.pdf p.18",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.36",
+      "NLP_Chap2_Vectorisation de texte.pdf p.17",
+      "NLP_Chap1_Prétraitement.pdf p.7"
+    ],
+    "duree_s": 3.55
+  },
+  {
+    "type": "dans",
+    "question": "Quelle est la différence entre l'IDF classique et l'IDF lissée ?",
+    "reponse": "Voici les différences entre l'IDF classique et l'IDF lissée telles qu'elles apparaissent dans le cours :\n\n* **Formules :** L'IDF classique est définie par $\\text{idf}_{\\text{classique}}(t) = \\ln \\frac{N}{\\text{df}_t}$, tandis que l'IDF lissée (utilisée avec scikit-learn) est définie par $\\text{idf}_{\\text{lissée}}(t) = 1 + \\ln \\frac{N}{\\text{df}_t + 1}$ [1].\n* **Traitement d'un terme présent partout :** \n  * L'IDF classique attribue un poids de zéro (ou un poids nul) à un terme présent partout [1][3].\n  * L'IDF lissée attribue la valeur 1 à un terme présent partout (avant application du TF) [1][3].",
+    "refus": false,
+    "meilleur_score": 0.865,
+    "citations": true,
+    "sources": [
+      "NLP_Chap2_Vectorisation de texte.pdf p.5",
+      "NLP_Chap2_Vectorisation de texte.pdf p.12",
+      "NLP_Chap2_Vectorisation de texte.pdf p.29",
+      "NLP_Chap2_Vectorisation de texte.pdf p.19",
+      "NLP_Chap2_Vectorisation de texte.pdf p.5"
+    ],
+    "duree_s": 1.54
+  },
+  {
+    "type": "dans",
+    "question": "Que se passe-t-il dans BM25 quand b = 0 ?",
+    "reponse": "Quand $b = 0$ :\n- Les deux valeurs de $K$ deviennent 1 [2].\n- Chaque facteur vaut $2,2 / (1 + 1,2)$ [2].\n- La correction de longueur est désactivée [2].",
+    "refus": false,
+    "meilleur_score": 0.859,
+    "citations": true,
+    "sources": [
+      "NLP_Chap2_Vectorisation de texte.pdf p.39",
+      "NLP_Chap2_Vectorisation de texte.pdf p.31",
+      "NLP_Chap2_Vectorisation de texte.pdf p.39",
+      "NLP_Chap2_Vectorisation de texte.pdf p.7",
+      "NLP_Chap2_Vectorisation de texte.pdf p.13"
+    ],
+    "duree_s": 0.66
+  },
+  {
+    "type": "dans",
+    "question": "À quoi servent les paramètres min_df et max_df ?",
+    "reponse": "* `min_df` indique le seuil inférieur de présence (ou seuil minimal) [3][5].\n* `max_df` indique le seuil supérieur (ou seuil maximal) [3][5].",
+    "refus": false,
+    "meilleur_score": 0.857,
+    "citations": true,
+    "sources": [
+      "NLP_Chap2_Vectorisation de texte.pdf p.17",
+      "NLP_Chap2_Vectorisation de texte.pdf p.25",
+      "NLP_Chap2_Vectorisation de texte.pdf p.17",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.54",
+      "NLP_Chap2_Vectorisation de texte.pdf p.4"
+    ],
+    "duree_s": 0.44
+  },
+  {
+    "type": "dans",
+    "question": "Quelle est la cible de prédiction de CBOW et de Skip-gram ?",
+    "reponse": "Pour Word2Vec :\n- La cible de CBOW est le mot central [1][2].\n- Skip-gram prédit les voisins à partir du centre [5].",
+    "refus": false,
+    "meilleur_score": 0.876,
+    "citations": true,
+    "sources": [
+      "NLP_Chap2_Vectorisation de texte.pdf p.8",
+      "NLP_Chap2_Vectorisation de texte.pdf p.13",
+      "NLP_Chap2_Vectorisation de texte.pdf p.32",
+      "NLP_Chap2_Vectorisation de texte.pdf p.21",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.13"
+    ],
+    "duree_s": 0.51
+  },
+  {
+    "type": "dans",
+    "question": "Comment GloVe construit-il sa matrice de cooccurrences ?",
+    "reponse": "GloVe rassemble les observations locales dans une matrice mot-contexte $X$, où la cellule $X_{ij}$ cumule les apparitions du contexte $j$ autour du centre $i$ [1]. \n\nLa construction repose sur les éléments suivants :\n- Une fenêtre symétrique (par exemple de rayon 1 ou de rayon 2), sans franchir les limites des phrases, avec un poids unitaire par voisin [1]. \n- Selon la convention choisie, il est également possible de pondérer cette observation par l'inverse de la distance [4].",
+    "refus": false,
+    "meilleur_score": 0.867,
+    "citations": true,
+    "sources": [
+      "NLP_Chap2_Vectorisation de texte.pdf p.9",
+      "NLP_Chap2_Vectorisation de texte.pdf p.10",
+      "NLP_Chap2_Vectorisation de texte.pdf p.1",
+      "NLP_Chap2_Vectorisation de texte.pdf p.9",
+      "NLP_Chap2_Vectorisation de texte.pdf p.10"
+    ],
+    "duree_s": 0.65
+  },
+  {
+    "type": "dans",
+    "question": "Pourquoi un identifiant numérique ne suffit-il pas à représenter un mot ?",
+    "reponse": "Un identifiant numérique ne suffit pas à représenter un mot pour les raisons suivantes :\n- Le numéro indique simplement une adresse dans une table et la différence entre deux numéros n'est pas une mesure de sens [1]. \n- Remplacer partout un identifiant par un autre en permutant les lignes correspondantes ne change pas le contenu de la table consultée [1].",
+    "refus": false,
+    "meilleur_score": 0.858,
+    "citations": true,
+    "sources": [
+      "NLP_Chap3_Les embeddings en TALN.pdf p.2",
+      "NLP_Chap2_Vectorisation de texte.pdf p.11",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.15",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.13",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.16"
+    ],
+    "duree_s": 1.04
+  },
+  {
+    "type": "dans",
+    "question": "Quel est le rôle du token [SEP] dans BERT ?",
+    "reponse": "Le token [SEP] sert à séparer les différentes parties ou segments d'une paire de segments dans l'entrée [1][4]. Par exemple, il est placé après chaque segment dans une séquence composée d'une paire (comme « Lina écrit [SEP] Sami répond [SEP] »), ce qui permet de distinguer les deux parties de l'entrée [1][4].",
+    "refus": false,
+    "meilleur_score": 0.881,
+    "citations": true,
+    "sources": [
+      "NLP_Chap3_Les embeddings en TALN.pdf p.6",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.5",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.8",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.6",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.22"
+    ],
+    "duree_s": 0.74
+  },
+  {
+    "type": "dans",
+    "question": "Quelle proportion de tokens BERT masque-t-il pendant le préentraînement ?",
+    "reponse": "Dans la recette originale du préentraînement de BERT, 15 % des tokens candidats sont sélectionnés [1]. Parmi ces tokens sélectionnés, environ 80 % sont remplacés par [MASK] [1]. Cela représente une part de 0,15 × 0,80 = 12 % de tous les tokens candidats remplacés par [MASK] [4].",
+    "refus": false,
+    "meilleur_score": 0.886,
+    "citations": true,
+    "sources": [
+      "NLP_Chap3_Les embeddings en TALN.pdf p.8",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.22",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.19",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.32",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.5"
+    ],
+    "duree_s": 0.66
+  },
+  {
+    "type": "dans",
+    "question": "Qu'est-ce qu'un bi-encodeur comme Sentence-BERT ?",
+    "reponse": "Un bi-encodeur représente la requête et les passages dans un espace commun [1]. Sentence-BERT est une approche qui entraîne des encodeurs de phrases avec des exemples reliés par une tâche de comparaison, ce qui permet de stocker les vecteurs des documents avant l’arrivée de la requête [1].",
+    "refus": false,
+    "meilleur_score": 0.88,
+    "citations": true,
+    "sources": [
+      "NLP_Chap3_Les embeddings en TALN.pdf p.10",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.12",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.9",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.8",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.11"
+    ],
+    "duree_s": 0.53
+  },
+  {
+    "type": "dans",
+    "question": "Quelles sont les trois tables d'embeddings d'entrée de BERT ?",
+    "reponse": "Pour chaque position, BERT original consulte trois tables apprises :\n1. La description du token [1].\n2. La position absolue [1].\n3. Le segment [1].",
+    "refus": false,
+    "meilleur_score": 0.871,
+    "citations": true,
+    "sources": [
+      "NLP_Chap3_Les embeddings en TALN.pdf p.6",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.19",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.14",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.29",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.5"
+    ],
+    "duree_s": 0.64
+  },
+  {
+    "type": "dans",
+    "question": "Qu'est-ce qu'un grand modèle de langage (LLM) ?",
+    "reponse": "Un grand modèle de langage (Large Language Model, LLM) est un réseau de neurones, le plus souvent de type Transformer, entraîné sur de très grands corpus de texte pour modéliser la probabilité d'une suite de tokens [1]. Sa tâche d'entraînement de base consiste à prédire le token suivant [1]. Les LLMs sont des modèles de fondation, ce qui signifie qu'un même modèle est adaptable à de nombreuses tâches [1]. Le texte généré par un LLM est plausible statistiquement, mais pas nécessairement vrai [1]. Mathématiquement, un LLM modélise $P_\\theta(x_t \\mid x_{<t})$ et génère le texte token par token [2].",
+    "refus": false,
+    "meilleur_score": 0.924,
+    "citations": true,
+    "sources": [
+      "NLP_Chap4_LLMs.pdf p.5",
+      "NLP_Chap4_LLMs.pdf p.44",
+      "NLP_Chap4_LLMs.pdf p.2",
+      "NLP_Chap4_LLMs.pdf p.8",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.5"
+    ],
+    "duree_s": 0.62
+  },
+  {
+    "type": "dans",
+    "question": "Quel est l'effet de la température sur le softmax ?",
+    "reponse": "L'effet de la température ($\\tau$) sur le softmax est le suivant :\n\n* **Quand la température diminue (ou est très proche de 0) :** Elle concentre la probabilité sur le token dominant, ce qui conduit à un choix ou une génération quasi déterministe [3][4].\n* **Quand la température est haute (grand) :** Elle aplatit la distribution (la rend plus uniforme), ce qui donne un texte plus varié et plus risqué [3][4].",
+    "refus": false,
+    "meilleur_score": 0.862,
+    "citations": true,
+    "sources": [
+      "NLP_Chap4_LLMs.pdf p.28",
+      "NLP_Chap4_LLMs.pdf p.38",
+      "NLP_Chap4_LLMs.pdf p.8",
+      "NLP_Chap4_LLMs.pdf p.29",
+      "NLP_Chap4_LLMs.pdf p.12"
+    ],
+    "duree_s": 0.68
+  },
+  {
+    "type": "dans",
+    "question": "Quelles sont les trois grandes étapes de fabrication d'un LLM ?",
+    "reponse": "Les trois grandes étapes de fabrication d'un LLM sont :\n\n1. **Pré-entraînement** : prédiction du token suivant sur des corpus massifs (web, livres, code), ce qui est très coûteux et produit un modèle « de base » [1].\n2. **Affinage supervisé (SFT)** : entraînement sur des paires instruction–réponse de qualité [1].\n3. **Alignement** : amélioration de l’utilité et de la sécurité par des préférences humaines ou automatisées (comme le RLHF ou l'optimisation directe des préférences) [1].",
+    "refus": false,
+    "meilleur_score": 0.894,
+    "citations": true,
+    "sources": [
+      "NLP_Chap4_LLMs.pdf p.16",
+      "NLP_Chap4_LLMs.pdf p.44",
+      "NLP_Chap4_LLMs.pdf p.2",
+      "NLP_Chap4_LLMs.pdf p.5",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.4"
+    ],
+    "duree_s": 0.59
+  },
+  {
+    "type": "dans",
+    "question": "Qu'est-ce que la stratégie de décodage top-p ?",
+    "reponse": "La stratégie de décodage top-p (ou noyau) consiste à restreindre le tirage aux tokens dont la probabilité cumulée atteint p [1].",
+    "refus": false,
+    "meilleur_score": 0.863,
+    "citations": true,
+    "sources": [
+      "NLP_Chap4_LLMs.pdf p.17",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.14",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.29",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.24",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.24"
+    ],
+    "duree_s": 54.47
+  },
+  {
+    "type": "dans",
+    "question": "Quelle mémoire faut-il pour les poids d'un modèle de 7 milliards de paramètres en 16 bits ?",
+    "reponse": "Pour un modèle ouvert ayant $7 \\times 10^9$ (7 milliards) de paramètres, la mémoire minimale pour les poids seuls en précision 16 bits (sachant que 16 bits = 2 octets) est de :\n$7 \\times 10^9 \\times 2 = 14 \\times 10^9$ octets, ce qui fait environ 14 Go [1][2].",
+    "refus": false,
+    "meilleur_score": 0.877,
+    "citations": true,
+    "sources": [
+      "NLP_Chap4_LLMs.pdf p.34",
+      "NLP_Chap4_LLMs.pdf p.35",
+      "NLP_Chap4_LLMs.pdf p.31",
+      "NLP_Chap4_LLMs.pdf p.40",
+      "NLP_Chap4_LLMs.pdf p.30"
+    ],
+    "duree_s": 0.74
+  },
+  {
+    "type": "dans",
+    "question": "Que signifie CAG ?",
+    "reponse": "CAG signifie Cache-Augmented Generation [4].",
+    "refus": false,
+    "meilleur_score": 0.848,
+    "citations": true,
+    "sources": [
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.14",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.1",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.16",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.6",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.26"
+    ],
+    "duree_s": 0.47
+  },
+  {
+    "type": "dans",
+    "question": "Que contient le cache KV ?",
+    "reponse": "Le cache KV contient les clés et les valeurs issues des représentations des jetons projetées par le modèle dans chaque couche d'attention [1]. \n\nPlus précisément :\n- Les **clés** (K) : le modèle compare la requête aux clés (de dimension $d_k$) pour obtenir des poids [1].\n- Les **valeurs** (V) : la somme pondérée de ces valeurs produit la sortie de l'attention [1].\n\nGrâce à l'attention causale, l'ajout de jetons ne modifiant pas les états du préfixe, il est possible de conserver ces clés et ces valeurs [1].",
+    "refus": false,
+    "meilleur_score": 0.857,
+    "citations": true,
+    "sources": [
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.15",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.14",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.17",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.19",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.26"
+    ],
+    "duree_s": 0.88
+  },
+  {
+    "type": "dans",
+    "question": "Quand faut-il reconstruire le cache dans un système CAG ?",
+    "reponse": "Il faut reconstruire le cache lorsqu'un règlement est révisé (par exemple, si une règle passe de 7 à 10 jours) [1]. Un cache construit avec l'ancien texte contient encore l'ancienne règle [1]. \n\nPour effectuer cette reconstruction, l'action à mener est la suivante :\n- Identifier la version du modèle, la tokenisation et le préfixe exact [1].\n- Invalider le cache obsolète et recalculer les états à partir de la première modification [1].",
+    "refus": false,
+    "meilleur_score": 0.896,
+    "citations": true,
+    "sources": [
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.18",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.14",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.19",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.15",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.16"
+    ],
+    "duree_s": 0.69
+  },
+  {
+    "type": "dans",
+    "question": "Comment un KAG représente-t-il les connaissances extraites des textes ?",
+    "reponse": "Un KAG (Knowledge-Augmented Generation) représente les connaissances extraites des textes à l'aide d'une base de connaissances construite à partir de textes et d'un schéma [1]. Cette construction implique :\n- L'extraction des faits [1].\n- L'alignement et l'indexation [1].\n- L'utilisation d'un graphe (et de passages liés) [1].",
+    "refus": false,
+    "meilleur_score": 0.879,
+    "citations": true,
+    "sources": [
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.20",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.23",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.24",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.1",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.7"
+    ],
+    "duree_s": 0.54
+  },
+  {
+    "type": "dans",
+    "question": "Quelle architecture choisir pour un grand corpus qui change souvent ?",
+    "reponse": "Pour un grand corpus évolutif, l'architecture adaptée est le RAG (Retrieval-Augmented Generation) [1].",
+    "refus": false,
+    "meilleur_score": 0.855,
+    "citations": true,
+    "sources": [
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.26",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.14",
+      "NLP_Chap2_Vectorisation de texte.pdf p.2",
+      "NLP_Chap4_LLMs.pdf p.21",
+      "NLP_Chap2_Vectorisation de texte.pdf p.13"
+    ],
+    "duree_s": 0.68
+  },
+  {
+    "type": "dans",
+    "question": "Quel est le rôle du clipping dans BLEU ?",
+    "reponse": "Le rôle du clipping (comptage tronqué) est d'empêcher de gonfler la précision en répétant un mot [2][3]. \n\nSans le clipping, répéter un mot courant suffirait à obtenir un score parfait [3]. Concrètement, un n-gramme du candidat ne peut pas être compté plus de fois qu'il n'apparaît dans la référence [3].",
+    "refus": false,
+    "meilleur_score": 0.848,
+    "citations": true,
+    "sources": [
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.9",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.48",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.8",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.13",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.50"
+    ],
+    "duree_s": 0.57
+  },
+  {
+    "type": "dans",
+    "question": "Que mesure ROUGE ?",
+    "reponse": "ROUGE est conçu pour le résumé et est orienté vers le rappel [3]. \n\nPlus précisément :\n- **ROUGE-N** mesure le rappel des n-grammes [3].\n- **ROUGE-L** est fondé sur la plus longue sous-séquence commune (LCS), c'est-à-dire les mots dans l'ordre mais pas forcément contigus [3].",
+    "refus": false,
+    "meilleur_score": 0.854,
+    "citations": true,
+    "sources": [
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.56",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.48",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.11",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.47",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.55"
+    ],
+    "duree_s": 0.62
+  },
+  {
+    "type": "dans",
+    "question": "Comment calcule-t-on le kappa de Cohen ?",
+    "reponse": "Le kappa de Cohen ($\\kappa$) se calcule à l'aide de la formule suivante :\n$$\\kappa = \\frac{p_o - p_e}{1 - p_e}$$\n\nDans cette formule :\n- $p_o$ représente l'accord observé [2].\n- $p_e$ représente l'accord attendu par hasard [2].\n\nEn Python, le calcul s'effectue de la manière suivante à partir de deux listes d'étiquettes de même longueur ($a$ et $b$) [1] :\n- L'accord observé $p_o$ se calcule en faisant la somme des éléments identiques au même indice divisée par le nombre total $n$ : `po = sum(x == y for x, y in zip(a, b)) / n` [1].\n- L'accord attendu par hasard $p_e$ se calcule en sommant, pour chaque étiquette $l$, le produit des fréquences d'apparition de cette étiquette dans chaque liste : `pe = sum((a.count(l) / n) * (b.count(l) / n) for l in labels)` [1].\n- Le résultat final est donné par $(p_o - p_e) / (1 - p_e)$ si $p_e < 1$ (sinon il retourne `nan`) [1].",
+    "refus": false,
+    "meilleur_score": 0.873,
+    "citations": true,
+    "sources": [
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.53",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.43",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.44",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.45",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.50"
+    ],
+    "duree_s": 1.04
+  },
+  {
+    "type": "dans",
+    "question": "Qu'est-ce que la métrique pass@k ?",
+    "reponse": "La métrique pass@k est une métrique objective utilisée pour la génération de code, où l'on évalue les solutions en exécutant le code plutôt qu'en comparant du texte [2][3]. \n\nSa définition correspond à la probabilité qu'au moins une solution parmi $k$ tirées sans remise soit correcte, à partir de $n$ solutions générées dont $c$ passent tous les tests unitaires [3]. La formule est la suivante :\n$$\\text{pass@k} = 1 - \\frac{\\binom{n-c}{k}}{\\binom{n}{k}}$$ [3]\n\nDu point de vue de l'interprétation :\n- Le pass@1 mesure la fiabilité du premier essai [1].\n- Le pass@k mesure le potentiel lorsque l'utilisateur peut réessayer [1].\n\nLa qualité de cette métrique dépend toutefois de la couverture des tests unitaires [3].",
+    "refus": false,
+    "meilleur_score": 0.874,
+    "citations": true,
+    "sources": [
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.39",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.56",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.37",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.38",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.47"
+    ],
+    "duree_s": 0.91
+  },
+  {
+    "type": "dans",
+    "question": "Quels sont les biais connus d'un LLM utilisé comme juge ?",
+    "reponse": "Les biais connus d'un LLM utilisé comme juge sont :\n\n* Le **biais de position** : le modèle favorise la première réponse [1].\n* Le **biais de longueur** : le modèle favorise les réponses longues [1].\n* L'**auto-préférence** : un modèle favorise son propre style [1].",
+    "refus": false,
+    "meilleur_score": 0.888,
+    "citations": true,
+    "sources": [
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.41",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.42",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.49",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.4",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.56"
+    ],
+    "duree_s": 0.68
+  },
+  {
+    "type": "hors",
+    "question": "Quelle est la capitale de l'Australie ?",
+    "reponse": "Je ne trouve pas cette information dans les documents du cours.",
+    "refus": true,
+    "meilleur_score": 0.771,
+    "citations": false,
+    "sources": [
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.35",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.36",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.54",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.45",
+      "NLP_Chap4_LLMs.pdf p.20"
+    ],
+    "duree_s": 0.03
+  },
+  {
+    "type": "hors",
+    "question": "Comment préparer une pâte à crêpes ?",
+    "reponse": "Je ne trouve pas cette information dans les documents du cours.",
+    "refus": true,
+    "meilleur_score": 0.843,
+    "citations": false,
+    "sources": [
+      "NLP_Chap3_Les embeddings en TALN.pdf p.14",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.19",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.29",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.5",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.29"
+    ],
+    "duree_s": 0.77
+  },
+  {
+    "type": "hors",
+    "question": "Qui a gagné la Coupe du monde de football 2018 ?",
+    "reponse": "Je ne trouve pas cette information dans les documents du cours.",
+    "refus": true,
+    "meilleur_score": 0.786,
+    "citations": false,
+    "sources": [
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.24",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.57",
+      "NLP_Chap1_Prétraitement.pdf p.3",
+      "NLP_Chap1_Prétraitement.pdf p.8",
+      "NLP_Chap6_Metriques_d_évaluation LLMs.pdf p.35"
+    ],
+    "duree_s": 0.03
+  },
+  {
+    "type": "hors",
+    "question": "Comment fonctionne un moteur diesel ?",
+    "reponse": "Je ne trouve pas cette information dans les documents du cours.",
+    "refus": true,
+    "meilleur_score": 0.801,
+    "citations": false,
+    "sources": [
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.34",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.7",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.25",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.27",
+      "NLP_Chap1_Prétraitement.pdf p.18"
+    ],
+    "duree_s": 0.43
+  },
+  {
+    "type": "hors",
+    "question": "Qu'est-ce que la photosynthèse ?",
+    "reponse": "Je ne trouve pas cette information dans les documents du cours.",
+    "refus": true,
+    "meilleur_score": 0.827,
+    "citations": false,
+    "sources": [
+      "NLP_Chap4_LLMs.pdf p.4",
+      "NLP_Chap4_LLMs.pdf p.22",
+      "NLP_Chap4_LLMs.pdf p.15",
+      "NLP_Chap4_LLMs.pdf p.10",
+      "NLP_Chap4_LLMs.pdf p.43"
+    ],
+    "duree_s": 0.45
+  },
+  {
+    "type": "hors",
+    "question": "Comment installer Docker sur Windows ?",
+    "reponse": "Je ne trouve pas cette information dans les documents du cours.",
+    "refus": true,
+    "meilleur_score": 0.812,
+    "citations": false,
+    "sources": [
+      "NLP_Chap1_Prétraitement.pdf p.20",
+      "NLP_Chap1_Prétraitement.pdf p.15",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.18",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.18",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.25"
+    ],
+    "duree_s": 50.58
+  },
+  {
+    "type": "hors",
+    "question": "Comment calcule-t-on la distance de Levenshtein entre deux mots ?",
+    "reponse": "Je ne trouve pas cette information dans les documents du cours.",
+    "refus": true,
+    "meilleur_score": 0.847,
+    "citations": false,
+    "sources": [
+      "NLP_Chap3_Les embeddings en TALN.pdf p.22",
+      "NLP_Chap2_Vectorisation de texte.pdf p.6",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.25",
+      "NLP_Chap2_Vectorisation de texte.pdf p.6",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.3"
+    ],
+    "duree_s": 0.49
+  },
+  {
+    "type": "hors",
+    "question": "Comment fonctionne un réseau de neurones LSTM ?",
+    "reponse": "Je ne trouve pas cette information dans les documents du cours.",
+    "refus": true,
+    "meilleur_score": 0.847,
+    "citations": false,
+    "sources": [
+      "NLP_Chap4_LLMs.pdf p.5",
+      "NLP_Chap4_LLMs.pdf p.13",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.7",
+      "NLP_Chap1_Prétraitement.pdf p.10",
+      "NLP_Chap4_LLMs.pdf p.44"
+    ],
+    "duree_s": 0.45
+  },
+  {
+    "type": "hors",
+    "question": "Qu'est-ce que l'algorithme de beam search ?",
+    "reponse": "Je ne trouve pas cette information dans les documents du cours.",
+    "refus": true,
+    "meilleur_score": 0.839,
+    "citations": false,
+    "sources": [
+      "NLP_Chap1_Prétraitement.pdf p.15",
+      "NLP_Chap1_Prétraitement.pdf p.14",
+      "NLP_Chap1_Prétraitement.pdf p.20",
+      "NLP_Chap5_RAG__CAG_et_KAG.pdf p.9",
+      "NLP_Chap3_Les embeddings en TALN.pdf p.14"
+    ],
+    "duree_s": 0.46
+  },
+  {
+    "type": "hors",
+    "question": "Qu'est-ce que l'architecture Mamba ?",
+    "reponse": "Je ne trouve pas cette information dans les documents du cours.",
+    "refus": true,
+    "meilleur_score": 0.796,
+    "citations": false,
+    "sources": [
+      "NLP_Chap4_LLMs.pdf p.43",
+      "NLP_Chap4_LLMs.pdf p.4",
+      "NLP_Chap4_LLMs.pdf p.27",
+      "NLP_Chap4_LLMs.pdf p.15",
+      "NLP_Chap4_LLMs.pdf p.18"
+    ],
+    "duree_s": 0.05
+  }
+]
